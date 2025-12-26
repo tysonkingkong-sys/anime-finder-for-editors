@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Anime Finder - Dark Mode</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<header class="header">
+  <div class="header-inner">
+    <h1 class="logo">animefinder</h1>
+  </div>
+</header>
+
+<main class="main">
+  <section class="hero">
+    <h2>Find the anime from a screenshot</h2>
+    <p>Upload an anime frame and instantly identify the anime, episode, and scene.</p>
+
+    <div class="upload-card">
+      <input type="file" id="fileInput" accept="image/*" hidden>
+      <button id="uploadBtn">
+        <i class="fas fa-upload"></i>
+        Upload Screenshot
+      </button>
+
+      <div id="preview"></div>
+
+      <button id="searchBtn" class="primary-btn">
+        <i class="fas fa-search"></i>
+        Identify Anime
+      </button>
+    </div>
+  </section>
+
+  <section class="results" id="results"></section>
+</main>
+
+<footer class="footer">
+  <p>Powered by trace.moe • For educational use</p>
+  <p style="margin-top: 0.5rem; font-size: 0.8rem; opacity: 0.7;">Made with ❤️ for the anime community</p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
